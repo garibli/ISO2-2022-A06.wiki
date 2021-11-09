@@ -1,0 +1,1 @@
+during The meeting, RADIT planning and context flow diagram were created and added to the documents of project.
