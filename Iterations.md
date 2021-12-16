@@ -31,4 +31,4 @@ This iteration is focused on the planning part of the project. As functional req
 
 ### calendar
 the [Calendar](https://docs.google.com/spreadsheets/d/1nxpeLoJhU9cbYNNACeehbpa57wHuEecE/edit#gid=1876322458) is designed by considering all iterations and their RADİT system
-![calendar](https://drive.google.com/file/d/1231TxQyynFAlBiM3NmLv-FM_ygnsBbnm/view?usp=sharing)
+[calendar](https://postimg.cc/XrxGvTvF)
