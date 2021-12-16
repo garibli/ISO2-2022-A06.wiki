@@ -1,0 +1,1 @@
+Here we are going to describe our iterations and present their planification on the calendar. We also introduce here the particular use cases, taking into account the particular RADIT stages.
