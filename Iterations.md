@@ -31,3 +31,6 @@ This iteration is focused on the planning part of the project. As functional req
 
 ### calendar
 the [Calendar](https://docs.google.com/spreadsheets/d/1nxpeLoJhU9cbYNNACeehbpa57wHuEecE/edit#gid=1876322458) is designed by considering all iterations, hours estimation and UDP planning
+
+### Priorities Table
+The [priorities table](https://docs.google.com/spreadsheets/d/1ECleb_CdDvPcXkLYXy9XkLJNuudEC-5G/edit?usp=sharing&ouid=107301911791216418268&rtpof=true&sd=true) consists each hours estimation corresponding to functional requirements 
