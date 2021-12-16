@@ -1,0 +1,1 @@
+Here we present the description and plannification of our iterations. Also we describe the particular use cases taking into account the particular RADIT stages.
