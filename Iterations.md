@@ -15,3 +15,6 @@ In this phase we are going to define the basic goals of the project. Cost of thi
 
 
 This iteration is focused on the planning part of the project. As functional requirements are clear, and  we can start implementations.
+
+### calendar
+[the calendar is designed by considering all iterations (with RADIT) system](https://docs.google.com/spreadsheets/d/1nxpeLoJhU9cbYNNACeehbpa57wHuEecE/edit#gid=1876322458)
