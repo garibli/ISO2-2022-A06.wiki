@@ -16,12 +16,12 @@ Here we present the description and planning of our iterations. Also we describe
 * FR5: managing _Vaccination_ class
 * FR6: managing _Notification_ class
 # ITERATIONS
-* FR1 - UC1
-* FR2 - UC2
-* FR3 - UC6
-* FR4 - UC3
-* FR5 - UC5
-* FR6 - UC4
+* İteration 1 - UC1
+* İteration 2 - UC2
+* İteration 3 - UC6
+* İteration 4 - UC3
+* İteration 5 - UC5
+* İteration 6 - UC4
 ## Iteration 0
 In this phase we are going to define the basic goals of the project. Cost of this iteration is 1000€.
 
@@ -31,4 +31,3 @@ This iteration is focused on the planning part of the project. As functional req
 
 ### calendar
 the [Calendar](https://docs.google.com/spreadsheets/d/1nxpeLoJhU9cbYNNACeehbpa57wHuEecE/edit#gid=1876322458) is designed by considering all iterations and their RADİT system
-[calendar](https://postimg.cc/XrxGvTvF)
