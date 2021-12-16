@@ -1,1 +1,0 @@
-In today's meeting team focused on the amendments in the iterations and planning of the project. Calendar was redesigned and uploaded to the repository. Furthermore,the components of the iterations are amended. The team created new focus points.
