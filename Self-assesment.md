@@ -1,0 +1,1 @@
+Summation of our work considerating our feelings about what we have managed to do during the whole software development process.
