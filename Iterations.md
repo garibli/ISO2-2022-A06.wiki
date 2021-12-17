@@ -18,10 +18,10 @@ Here we present the description and planning of our iterations. Also we describe
 # ITERATIONS
 * İteration 1 - UC1
 * İteration 2 - UC2
-* İteration 3 - UC6
-* İteration 4 - UC3
+* İteration 3 - UC3
+* İteration 4 - UC4
 * İteration 5 - UC5
-* İteration 6 - UC4
+* İteration 6 - UC6
 ## Iteration 0
 In this phase we are going to define the basic goals of the project. Cost of this iteration is 1000€.
 
