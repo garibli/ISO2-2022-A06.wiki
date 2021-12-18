@@ -49,17 +49,22 @@ the [calendar](https://docs.google.com/spreadsheets/d/1nxpeLoJhU9cbYNNACeehbpa57
 The [priorities table](https://docs.google.com/spreadsheets/d/1ECleb_CdDvPcXkLYXy9XkLJNuudEC-5G/edit?usp=sharing&ouid=107301911791216418268&rtpof=true&sd=true) consists each hours estimation corresponding to functional requirements 
 [![priorities.jpg](https://i.postimg.cc/ydpmhpLh/priorities.jpg)](https://postimg.cc/XGFB4LSX)
 ## Iteration 1
-In this iteration the Use Case 1 is handled = developing of the _User_ class. The class is implemented with the attributes enabling to store the user identifying information, that are vital to create a personal account for user. The Requirements, Analysis and Implementation were done by Hania, Testing part is done by Fuad
+In this iteration the Use Case 1 is handled = developing of the _User_ class. The class is implemented with the attributes and methods enabling to create, read, update and delete the user identifying information, that are vital to maintain a personal account for user.  The Requirements, Analysis and Implementation were done by Hania, Testing part is done by Fuad
 
 ## Iteration 2 
-This iterarion is related to the Use Case 2. The _Disease_ class is developed. Implementation is focused on enabling gathering the charasteristics of the potential disease.
+This iterarion is related to the Use Case 2. The _Disease_ class is developed. Implementation is focused on enabling gathering the charasteristics of the potential disease. The Requirements and Implementation were done by Julia and Testing part has been done by Bafode.
 
 ## Itereation 3
-
+This iteration is focused on developing the Use Case 3. This use case is responsible for making possible for the user to set _appointment_.
+The Desing and Implementation was done by Elif and Testing has been done by Nisa. 
 
 ## Itereation 4
+In this Iteration the use case 4 has been handled, which implies that the CRUD _medicine system_ has been developed. It is an essential part of the systems for managing the treatment process. The Design and Implementation has been done by Nisa and Testing has been done by Elif.
+
 
 ## Itereation 5
+In the Iteration 5 the effort to obtain the Use Case 5 has been made. Here the class for managing the _vaccination_ has been developed. We considered all the essential issues for managing the vaccination. The Requirements and Implementation parts have been fulfilled by Bafode, Testing has been done by Hanna.
 
 ## Itereation 6
-
+Iteration 6 is related to use case 6, which implies the development of the _notification_ class. It finds its use in sending and receiving notifications from the system.
+The Requirements and Implementation parts have been fulfilled by Fuad, Testing has been done by Julia.
