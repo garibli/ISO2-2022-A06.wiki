@@ -8,4 +8,4 @@ We are developing our application in the group of six software engineers:
 * Bafode Camara
 * Fuad Garibli
 * Nisa Beyza Nar
-* Elif Beyza Tok Tok
+* Elif Beyza Tok
