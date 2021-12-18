@@ -1,2 +1,9 @@
 # Welcome to the ISO2-2022-A06 wiki! 
-the project is aimed to build a health system for SESCAM
+The project is aimed to build a health system for SESCAM.
+* We are developing our application in the group of six software engineers:
+*Hanna Jarlaczyńska
+*Julia Kahan
+*Bafode Camara
+*Fuad Garibli
+*Nisa Beyza Nar
+*Elif Beyza Tok Tok
