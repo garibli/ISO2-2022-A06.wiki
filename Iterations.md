@@ -22,6 +22,8 @@ Here we present the description and planning of our iterations. Also we describe
 * İteration 4 - UC4
 * İteration 5 - UC5
 * İteration 6 - UC6
+## Work distribution in the field of iterations
+[Who works with each iteration?](https://docs.google.com/spreadsheets/d/1Z2P7GSG5MHBVgduAXRf_QO2I-TiHMeekmb3zFQKZgrI/edit?usp=sharing)
 ## Iteration 0
 In this phase we are going to define the basic goals of the project. Cost of this iteration is 1000€.
 
@@ -34,3 +36,6 @@ the [calendar](https://docs.google.com/spreadsheets/d/1nxpeLoJhU9cbYNNACeehbpa57
 
 ### Priorities Table
 The [priorities table](https://docs.google.com/spreadsheets/d/1ECleb_CdDvPcXkLYXy9XkLJNuudEC-5G/edit?usp=sharing&ouid=107301911791216418268&rtpof=true&sd=true) consists each hours estimation corresponding to functional requirements 
+
+
+
