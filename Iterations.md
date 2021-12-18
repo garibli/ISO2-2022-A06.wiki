@@ -49,7 +49,7 @@ the [calendar](https://docs.google.com/spreadsheets/d/1nxpeLoJhU9cbYNNACeehbpa57
 The [priorities table](https://docs.google.com/spreadsheets/d/1ECleb_CdDvPcXkLYXy9XkLJNuudEC-5G/edit?usp=sharing&ouid=107301911791216418268&rtpof=true&sd=true) consists each hours estimation corresponding to functional requirements 
 [![priorities.jpg](https://i.postimg.cc/ydpmhpLh/priorities.jpg)](https://postimg.cc/XGFB4LSX)
 ## Iteration 1
-In this iteration the Use Case 1 is handled = developing of the _User_ class. The class is implemented with the attributes enabling to store the user identifying information, that are vital to create a personal account for user.
+In this iteration the Use Case 1 is handled = developing of the _User_ class. The class is implemented with the attributes enabling to store the user identifying information, that are vital to create a personal account for user. The Requirements, Analysis and Implementation were done by Hania, 
 
 ## Iteration 2 
 This iterarion is related to the Use Case 2. The _Disease_ class is developed. Implementation is focused on enabling gathering the charasteristics of the potential disease.
