@@ -39,15 +39,15 @@ The [priorities table](https://docs.google.com/spreadsheets/d/1ECleb_CdDvPcXkLYX
 ## Iteration 1
 In this iteration the Use Case 1 is handled = developing of the _User_ class. The class is implemented with the attributes enabling to store the user identifying information, that are vital to create a personal account for user.
 
-##Iteration 2 
+## Iteration 2 
 This iterarion is related to the Use Case 2. The _Disease_ class is developed. Implementation is focused on enabling gathering the charasteristics of the potential disease.
 
-##Itereation 3
+## Itereation 3
 
 
-##Itereation 4
+## Itereation 4
 
-##Itereation 5
+## Itereation 5
 
-##Itereation 6
+## Itereation 6
 
