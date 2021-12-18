@@ -50,7 +50,7 @@ The [priorities table](https://docs.google.com/spreadsheets/d/1ECleb_CdDvPcXkLYX
 [![priorities.jpg](https://i.postimg.cc/ydpmhpLh/priorities.jpg)](https://postimg.cc/XGFB4LSX)
 ## Iteration 1
 * _18/12/21_
-In this iteration the Use Case 1 is handled = developing of the _User_ class. The class is implemented with the attributes and methods enabling to create, read, update and delete the user identifying information, that are vital to maintain a personal account for user.  The Requirements, Analysis and Implementation were done by Hania, Testing part is done by Fuad
+In this iteration the Use Case 1 is handled = developing of the _User_ class. The class is implemented with the attributes and methods enabling to create, read, update and delete the user identifying information, that are vital to maintain a personal account for user.  The Requirements, Analysis and Implementation were done by Hania, Testing part is done by Fuad. [Here](https://drive.google.com/file/d/1VXEXLc8WMwANGs2c_uo2gL6z5enWBBQQ/view?usp=sharing) you can see class diagram for this iteration.
 
 ## Iteration 2 
 * _19/12/21_
