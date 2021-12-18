@@ -9,12 +9,22 @@ Here we present the description and planning of our iterations. Also we describe
 * Java 8 programming language will be used for the application;
 * Visual Paradigm will be used for the project management, as it allows to generate different diagrams by automatically generating codes;
 # Requirements
-* FR1: managing _User_ class
-* FR2: managing _Disease_ class
-* FR3: managing _Appointment_ class 
-* FR4: managing _Medicine_ class
-* FR5: managing _Vaccination_ class
-* FR6: managing _Notification_ class
+* FR1: _User_ authentication
+* FR2: CRUD system for _User_
+* FR3: CRUD system for _Disease_
+* FR4: make appointment
+* FR5: CRUD system for medicine
+* FR6: managing  Vaccination
+* FR7: managing  Notification
+
+# Use Cases
+* UC1: FR1,FR2
+* UC2: FR3
+* UC3: FR4
+* UC4: FR5
+* UC5: FR6
+* UC6: FR7
+
 # ITERATIONS
 * İteration 1 - UC1
 * İteration 2 - UC2
