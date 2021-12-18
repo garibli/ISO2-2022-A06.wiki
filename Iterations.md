@@ -54,7 +54,7 @@ In this iteration the Use Case 1 is handled = developing of the _User_ class. Th
 
 ## Iteration 2 
 * _19/12/21_
-This iterarion is related to the Use Case 2. The _Disease_ class is developed. Implementation is focused on enabling gathering the charasteristics of the potential disease. The Requirements and Implementation were done by Julia and Testing part has been done by Bafode.
+This iterarion is related to the Use Case 2. The _Disease_ class is developed. Implementation is focused on enabling gathering the charasteristics of the potential disease. The Requirements and Implementation were done by Julia and Testing part has been done by Bafode. The _disease_ class diagram may be seen [here] (https://drive.google.com/drive/folders/1HWSu113GgmIoS2B2uXLS_zYQjeOBZhwV?usp=sharing)
 
 ## Itereation 3
 * _20/12/21_
