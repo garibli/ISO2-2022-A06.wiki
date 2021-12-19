@@ -60,11 +60,12 @@ This iterarion is related to the Use Case 2. The _Disease_ class is developed. I
 ## Iteration 3
 * _20/12/21_
 This iteration is focused on developing the Use Case 3. This use case is responsible for making possible for the user to set _appointment_.
-The Requirements, Analysis and Implementation were done by Elif and Testing has been done by Nisa. 
+The Requirements, Analysis and Implementation were done by Elif and Testing has been done by Nisa. The disease class diagram may be seen
+ [here](https://drive.google.com/drive/folders/1ZKJrfIUi2_wDO00cGJvb3WL-QDMkMdsd?usp=sharing).
 
 ## Iteration 4
 * _21/12/21_
-In this Iteration the use case 4 has been handled, which implies that the CRUD _medicine system_ has been developed. It is an essential part of the systems for managing the treatment process. The Requirements, Analysis and Implementation were done by Nisa and Testing has been done by Elif.
+In this Iteration the use case 4 has been handled, which implies that the CRUD _medicine system_ has been developed. It is an essential part of the systems for managing the treatment process. The Requirements, Analysis and Implementation were done by Nisa and Testing has been done by Elif. The disease class diagram may be seen [here](https://drive.google.com/drive/folders/1wHhvJPqSCyuP4WBWiePWtoy7S93zeCHa?usp=sharing).
 
 
 ## Iteration 5
