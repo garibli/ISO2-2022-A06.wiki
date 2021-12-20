@@ -37,6 +37,8 @@ Here we present the description and planning of our iterations. Also we describe
 [Who works with each iteration?](https://docs.google.com/spreadsheets/d/1Z2P7GSG5MHBVgduAXRf_QO2I-TiHMeekmb3zFQKZgrI/edit?usp=sharing)
 [![Zrzut-ekranu-2021-12-20-o-23-19-06.png](https://i.postimg.cc/D0xj47Wm/Zrzut-ekranu-2021-12-20-o-23-19-06.png)](https://postimg.cc/Pv8zBsQk)
 ### Why the distribution like that?
+
+As we are young software engineers, who definietely have much to explore in the huge field of software enigneers. We wanted to let each of our team member to develop working with requirements, analysis, design, iteration and testing while working with project like that. That is why we decided to assign 2 people to each iteration. Moreover, the division where one person is always doing only testing is more clear. It also let use improve our cooperation - it may seem a bit complicated and unecessary at first, but for us it is very important, It really helps with maintaining our cooperative relations, and makes everyone more alert and aware of the current state of project.
 ## Iteration 0
 In this phase we are going to define the basic goals of the project. Cost of this iteration is 1000€.
 
