@@ -23,5 +23,5 @@ On this meeting the lab project work was divided between the team members and it
 ### **6th meeting on 16.12.2021**
 The team gathered around to make some essential amendments for the project. The planning system and calendar redesigned. The main focus points were declared. Iterations were reviewed and be determined to have some lackings what is mandatory to fix.
 
-###  **7th meeting on 18.12.2021
+###  7th meeting on 18.12.2021
 The team a assigned functional requirements and managed creating iterations. Team member Hania did the Requirements analysis and implementation of iteration 1 while Fuad did the testing and merging on github.
