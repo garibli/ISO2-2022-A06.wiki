@@ -47,7 +47,7 @@ The [priorities table](https://docs.google.com/spreadsheets/d/1ECleb_CdDvPcXkLYX
 
 ### calendar
 the [calendar](https://docs.google.com/spreadsheets/d/1nxpeLoJhU9cbYNNACeehbpa57wHuEecE/edit?usp=sharing&ouid=107301911791216418268&rtpof=true&sd=true) is designed by considering all iterations, hours estimation and UDP planning
-[![calendar.jpg](https://i.postimg.cc/xC5swPtq/calendar.jpg)](https://postimg.cc/0M6dm7gq)
+[![Zrzut-ekranu-2021-12-20-o-22-23-46.png](https://i.postimg.cc/3xxhqwjf/Zrzut-ekranu-2021-12-20-o-22-23-46.png)](https://postimg.cc/6ygF2tmC)
 
 
 ## Iteration 1
