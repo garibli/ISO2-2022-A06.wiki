@@ -41,14 +41,15 @@ In this phase we are going to define the basic goals of the project. Cost of thi
 
 This iteration is focused on the planning part of the project. As functional requirements are clear, and  we can start implementations.
 
+### Priorities Table
+The [priorities table](https://docs.google.com/spreadsheets/d/1ECleb_CdDvPcXkLYXy9XkLJNuudEC-5G/edit?usp=sharing&ouid=107301911791216418268&rtpof=true&sd=true) consists each hours estimation corresponding to functional requirements 
+[![priorities.jpg](https://i.postimg.cc/ydpmhpLh/priorities.jpg)](https://postimg.cc/XGFB4LSX)
 
 ### calendar
 the [calendar](https://docs.google.com/spreadsheets/d/1nxpeLoJhU9cbYNNACeehbpa57wHuEecE/edit?usp=sharing&ouid=107301911791216418268&rtpof=true&sd=true) is designed by considering all iterations, hours estimation and UDP planning
 [![calendar.jpg](https://i.postimg.cc/xC5swPtq/calendar.jpg)](https://postimg.cc/0M6dm7gq)
 
-### Priorities Table
-The [priorities table](https://docs.google.com/spreadsheets/d/1ECleb_CdDvPcXkLYXy9XkLJNuudEC-5G/edit?usp=sharing&ouid=107301911791216418268&rtpof=true&sd=true) consists each hours estimation corresponding to functional requirements 
-[![priorities.jpg](https://i.postimg.cc/ydpmhpLh/priorities.jpg)](https://postimg.cc/XGFB4LSX)
+
 ## Iteration 1
 * _18/12/21_
 In this iteration the Use Case 1 is handled = developing of the _User_ class. The class is implemented with the attributes and methods enabling to create, read, update and delete the user identifying information, that are vital to maintain a personal account for user.  The Requirements, Analysis and Implementation were done by Hania, Testing part is done by Fuad. [Here](https://drive.google.com/file/d/1VXEXLc8WMwANGs2c_uo2gL6z5enWBBQQ/view?usp=sharing) you can see class diagram for this iteration.
