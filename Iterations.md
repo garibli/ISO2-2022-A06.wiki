@@ -35,6 +35,8 @@ Here we present the description and planning of our iterations. Also we describe
 * İteration 6 - UC6
 ## Work distribution in the field of iterations
 [Who works with each iteration?](https://docs.google.com/spreadsheets/d/1Z2P7GSG5MHBVgduAXRf_QO2I-TiHMeekmb3zFQKZgrI/edit?usp=sharing)
+[![Zrzut-ekranu-2021-12-20-o-23-19-06.png](https://i.postimg.cc/D0xj47Wm/Zrzut-ekranu-2021-12-20-o-23-19-06.png)](https://postimg.cc/Pv8zBsQk)
+###Why the distribution like that?
 ## Iteration 0
 In this phase we are going to define the basic goals of the project. Cost of this iteration is 1000€.
 
