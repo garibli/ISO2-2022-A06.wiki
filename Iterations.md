@@ -75,9 +75,9 @@ In this Iteration the use case 4 has been handled, which implies that the CRUD _
 
 ## Iteration 5
 * _21/12/21_
-In the Iteration 5 the effort to obtain the Use Case 5 has been made. Here the class for managing the _vaccination_ has been developed. We considered all the essential issues for managing the vaccination. The Requirements and Implementation parts have been fulfilled by Bafode, Testing has been done by Hanna.
+In the Iteration 5 the effort to obtain the Use Case 5 has been made. Here the class for managing the _vaccination_ has been developed. We considered all the essential issues for managing the vaccination. The Requirements and Implementation parts have been fulfilled by Bafode, Testing has been done by Hanna. The vaccination class diagram may be seen [here](https://drive.google.com/file/d/1S2wVx4VWQ4HN_pmW0nul56gbGFi0wkAw/view?usp=sharing).
 
 ## Iteration 6
 * _22/12/21_
 Iteration 6 is related to use case 6, which implies the development of the _notification_ class. It finds its use in sending and receiving notifications from the system.
-The Requirements, Analysis and Implementation parts have been fulfilled by Fuad, Testing has been done by Julia. The vaccination class diagram may be seen [here](https://drive.google.com/file/d/1S2wVx4VWQ4HN_pmW0nul56gbGFi0wkAw/view?usp=sharing).
+The Requirements, Analysis and Implementation parts have been fulfilled by Fuad, Testing has been done by Julia. 
