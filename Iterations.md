@@ -80,4 +80,4 @@ In the Iteration 5 the effort to obtain the Use Case 5 has been made. Here the c
 ## Iteration 6
 * _22/12/21_
 Iteration 6 is related to use case 6, which implies the development of the _notification_ class. It finds its use in sending and receiving notifications from the system.
-The Requirements, Analysis and Implementation parts have been fulfilled by Fuad, Testing has been done by Julia. The vaccination class diagram may be seen [here](https://drive.google.com/file/d/1S2wVx4VWQ4HN_pmW0nul56gbGFi0wkAw/view?usp=sharing)
+The Requirements, Analysis and Implementation parts have been fulfilled by Fuad, Testing has been done by Julia. The vaccination class diagram may be seen [here](https://drive.google.com/file/d/1S2wVx4VWQ4HN_pmW0nul56gbGFi0wkAw/view?usp=sharing).
