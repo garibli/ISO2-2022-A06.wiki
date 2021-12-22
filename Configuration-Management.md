@@ -1,5 +1,5 @@
 ### Versioning management
-For our project we are going to use semantic versioning A.B.C, where:
-* A - number of iteration
-* B - number of new features
-* C - is increased when there occurs a bug
+For our project we are going to use semantic versioning M.m.p, where:
+* M - is equal to 0 as we have only one life cycle
+* m - increases as number of feature increases
+* p - is increased every time a bug occurs
