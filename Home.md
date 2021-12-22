@@ -7,5 +7,6 @@ We are developing our application in the group of six software engineers:
 * Julia Kahan
 * Bafode Camara
 * Fuad Garibli
-* Nisa Beyza Nar
 * Elif Beyza Tok
+* Nisa Beyza Nar
+Team leader: Fuad Garibli
