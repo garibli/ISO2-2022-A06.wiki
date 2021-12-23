@@ -17,6 +17,9 @@ Here we present the description and planning of our iterations. Also we describe
 * FR6: managing  Vaccination
 * FR7: managing  Notification
 
+# Why one class per use case?
+As young developers, the team estimated the class-containing project to be build-up with maximum efficiency. The frustration of complexity is highly neglected by the team. So, we decided to create each class separately and at the epilogue, to adjoint them to one-another. It is more easily understandable, and as the design of each class were done by many team members, at the end it was easy to make opinion trade about the final performance of the software.
+
 # Use Cases
 * [Use case](https://drive.google.com/file/d/1xQnU96Q3lSCX30cJ0_sDpb6CXWfm6paT/view?usp=sharing) diagram for the client: [![client.jpg](https://i.postimg.cc/V6m7JkSv/client.jpg)](https://postimg.cc/f3q7FZfQ)
 * [Use case](https://drive.google.com/file/d/1iJFT_B9l9nTER284EJjlPYCjHRZJmhlG/view?usp=sharing) diagram for the server:  [![server.jpg](https://i.postimg.cc/fy00Zxw9/server.jpg)](https://postimg.cc/RJ40LJJS)
