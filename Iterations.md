@@ -18,8 +18,8 @@ Here we present the description and planning of our iterations. Also we describe
 * FR7: managing  Notification
 
 # Use Cases
-* Use case diagram for the client: [![client.jpg](https://i.postimg.cc/V6m7JkSv/client.jpg)](https://postimg.cc/f3q7FZfQ)
-*Use case diagram for the server:  [![server.jpg](https://i.postimg.cc/fy00Zxw9/server.jpg)](https://postimg.cc/RJ40LJJS)
+* [Use case](https://drive.google.com/file/d/1xQnU96Q3lSCX30cJ0_sDpb6CXWfm6paT/view?usp=sharing) diagram for the client: [![client.jpg](https://i.postimg.cc/V6m7JkSv/client.jpg)](https://postimg.cc/f3q7FZfQ)
+* [Use case](https://drive.google.com/file/d/1iJFT_B9l9nTER284EJjlPYCjHRZJmhlG/view?usp=sharing) diagram for the server:  [![server.jpg](https://i.postimg.cc/fy00Zxw9/server.jpg)](https://postimg.cc/RJ40LJJS)
 
 Each of the following use cases is a combination of two parallel  use cases, for example: UC1 = UC1.S(server) + UC2.C(client).
 * UC1: FR1,FR2
