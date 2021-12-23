@@ -25,3 +25,6 @@ The team gathered around to make some essential amendments for the project. The 
 
 ###  7th meeting on 18.12.2021
 The team a assigned functional requirements and managed creating iterations. Team member Hania did the Requirements analysis and implementation of iteration 1 while Fuad did the testing and merging on github.
+
+### 8th meeting on 23.12.2021
+The team discussed final steps, glanced over the porject. Iteration 7 was disccussed as it was transition.
