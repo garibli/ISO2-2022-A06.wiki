@@ -94,3 +94,5 @@ In the Iteration 5 the effort to obtain the Use Case 5 has been made. Here the c
 * _22/12/21_
 Iteration 6 is related to use case 6, which implies the development of the _notification_ class. It finds its use in sending and receiving notifications from the system.
 The Requirements, Analysis and Implementation parts have been fulfilled by Fuad, Testing has been done by Julia. The notification class diagram may be seen [here](https://drive.google.com/file/d/13xNjqFjitbE335GNIwbqyHqQiXl_IQBT/view?usp=sharing).
+## Iteration 7
+as it is the final iteration, the team has fullfilled all the other iterations, implementations and testings, it is a transitional period for launching the project.
