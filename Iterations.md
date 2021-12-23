@@ -18,7 +18,7 @@ Here we present the description and planning of our iterations. Also we describe
 * FR7: managing  Notification
 
 # Use Cases
-* [![Client-Side-App-and-Server-Side-App.jpg](https://i.postimg.cc/sx6YhqMm/Client-Side-App-and-Server-Side-App.jpg)](https://postimg.cc/XB5BM2cB)
+* Use case diagram for the client [![client.jpg](https://i.postimg.cc/V6m7JkSv/client.jpg)](https://postimg.cc/f3q7FZfQ)
 * UC1: FR1,FR2
 * UC2: FR3
 * UC3: FR4
