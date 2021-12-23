@@ -9,6 +9,8 @@ Here we present the description and planning of our iterations. Also we describe
 * Java 8 programming language will be used for the application;
 * Visual Paradigm will be used for the project management, as it allows to generate different diagrams by automatically generating codes;
 # Requirements
+
+Each of the following functional requirements is a combination of two parallel functional requirements - for client side and for server side, for example FR4 = FR4.C (where "C" stands for "client) + FR4.S(where "S" stands for server).
 * FR1: _User_ authentication
 * FR2: CRUD system for _User_
 * FR3: CRUD system for _Disease_
