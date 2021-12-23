@@ -53,9 +53,14 @@ In this phase we are going to define the basic goals of the project. Cost of thi
 
 This iteration is focused on the planning part of the project. As functional requirements are clear, and  we can start implementations.
 
-### Priorities Table
-The [priorities table](https://docs.google.com/spreadsheets/d/1ECleb_CdDvPcXkLYXy9XkLJNuudEC-5G/edit?usp=sharing&ouid=107301911791216418268&rtpof=true&sd=true) consists each hours estimation corresponding to functional requirements 
-[![priorities.jpg](https://i.postimg.cc/ydpmhpLh/priorities.jpg)](https://postimg.cc/XGFB4LSX)
+### Priorities Tables
+
+The [priorities table](https://docs.google.com/spreadsheets/d/1xVtFx_rijIusF54xzdCg4ObCykuV34qQnPKTP6GpE6s/edit?usp=sharing) consists each hours estimation corresponding to functional requirements. Since our application is a client-server app, we have the priorities tables for functional requirements corresponding to the client and to the server separetely. The general priorities table is a combination of the values for client side and server.
+[![Zrzut-ekranu-2021-12-23-o-21-23-56.png](https://i.postimg.cc/Vv5T2rRp/Zrzut-ekranu-2021-12-23-o-21-23-56.png)](https://postimg.cc/7J8m2Ljn)
+
+Priorities table for client side: [![Zrzut-ekranu-2021-12-23-o-21-23-43.png](https://i.postimg.cc/wvR4V8jY/Zrzut-ekranu-2021-12-23-o-21-23-43.png)](https://postimg.cc/DJFcvNGx)
+
+Priorities table for server side: [![Zrzut-ekranu-2021-12-23-o-21-23-35.png](https://i.postimg.cc/rpKfVXWR/Zrzut-ekranu-2021-12-23-o-21-23-35.png)](https://postimg.cc/CZpG72cw)
 
 ### calendar
 the [calendar](https://docs.google.com/spreadsheets/d/1nxpeLoJhU9cbYNNACeehbpa57wHuEecE/edit?usp=sharing&ouid=107301911791216418268&rtpof=true&sd=true) is designed by considering all iterations, hours estimation and UDP planning
