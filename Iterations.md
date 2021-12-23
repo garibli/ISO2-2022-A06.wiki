@@ -56,6 +56,8 @@ This iteration is focused on the planning part of the project. As functional req
 ### Priorities Tables
 
 The [priorities table](https://docs.google.com/spreadsheets/d/1xVtFx_rijIusF54xzdCg4ObCykuV34qQnPKTP6GpE6s/edit?usp=sharing) consists each hours estimation corresponding to functional requirements. Since our application is a client-server app, we have the priorities tables for functional requirements corresponding to the client and to the server separetely. The general priorities table is a combination of the values for client side and server.
+
+The table was done by considering the each RADIT specification and its stipulation of the temporal period. As the highest time is requested by implementation, its timic requisite is the highest. Both client and server charts are done separately by appraising the demands of the project.
 [![Zrzut-ekranu-2021-12-23-o-21-23-56.png](https://i.postimg.cc/Vv5T2rRp/Zrzut-ekranu-2021-12-23-o-21-23-56.png)](https://postimg.cc/7J8m2Ljn)
 
 Priorities table for client side: [![Zrzut-ekranu-2021-12-23-o-21-23-43.png](https://i.postimg.cc/wvR4V8jY/Zrzut-ekranu-2021-12-23-o-21-23-43.png)](https://postimg.cc/DJFcvNGx)
